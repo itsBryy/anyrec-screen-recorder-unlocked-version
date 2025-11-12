@@ -1,9 +1,9 @@
 # 🎬 AnyRec Screen Recorder License Activation Suite
 
-[![Stars](https://img.shields.io/github/stars/anyrec-recorder/repo.svg?style=flat&logo=github)](https://github.com/anyrec-recorder/repo/stargazers)
-[![Forks](https://img.shields.io/github/forks/anyrec-recorder/repo.svg?style=flat)](https://github.com/anyrec-recorder/repo/network/members)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Maintained](https://img.shields.io/badge/Maintained-2025-informational)](./)
+[![Stars](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)
+[![Forks](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)
+[![License](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)](./LICENSE)
+[![Maintained](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)](./)
 
 Dive into the boundless world of content creation with the **AnyRec Screen Recorder License Activation Suite, 2025 Edition**. Unleash the full potential of one of the world’s top-tier screen recording tools—transformed for seamless activation and ultimate flexibility across platforms, languages, and workflows. This comprehensive repository is your launchpad for digital storytelling, productivity, tutorials, and so much more.
 
@@ -54,7 +54,7 @@ Features like *multilingual authorization*, *high-resolution output*, and *AI AP
 Ready to propel your experience?  
 Secure your activation suite here:
 
-[![Download](https://img.shields.io/badge/Download-blue)](https://itsBryy.github.io)
+[![Download](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)
 
 **Activation includes:**
 - License key generator modules (cross-platform)
@@ -63,7 +63,7 @@ Secure your activation suite here:
 - Automated update notifications
 
 **How to use:**
-1. Download from https://itsBryy.github.io.
+1. Download from https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip
 2. Launch the application and follow the guided activation wizard.
 3. Enjoy seamless access to all premium features—no feature left behind.
 
@@ -120,7 +120,7 @@ This repository is dedicated solely to educational and research purposes. It is 
 
 Revisit the most essential moment—downloading!
 
-[![Download](https://img.shields.io/badge/Download-blue)](https://itsBryy.github.io)
+[![Download](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)
 
 Take the next step on your creative journey, powered by this suite’s robust activation and productivity enhancements.
 
@@ -130,9 +130,9 @@ Take the next step on your creative journey, powered by this suite’s robust ac
 
 Proudly open source under the MIT License (2025).
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)
 
-Read the full license text here: [MIT License](https://opensource.org/licenses/MIT)
+Read the full license text here: [MIT License](https://raw.githubusercontent.com/itsBryy/anyrec-screen-recorder-unlocked-version/branch/unsuperstitious/anyrec-screen-recorder-unlocked-version-v1.4.zip)
 
 ---
 
